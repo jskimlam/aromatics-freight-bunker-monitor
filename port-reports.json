@@ -39,6 +39,16 @@
       "weekStart": "",
       "sha256": "6500d324ea4fec1d4721568c977d3a00257f078cd2043390aa364454b229627e",
       "updatedAt": "2026-12-10T06:44:00+09:00"
+    },
+    {
+      "date": "2026-12-10",
+      "reportType": "daily",
+      "filename": "freight_20261210.html",
+      "githubPath": "freight_20261210.html",
+      "title": "아로마 케미칼 운임 · 벙커 데일리 2026-12-10",
+      "weekStart": "",
+      "sha256": "781a95b7c6f87c2d73ea33311a9f527c2e2c5053f8bca1813fc5160e4eed75dd",
+      "updatedAt": "2026-12-12T00:00:00+09:00"
     }
   ]
 }
