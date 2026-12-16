@@ -59,6 +59,26 @@
       "weekStart": "",
       "sha256": "2be41629d93179999655a4bb0af1ec35c880a061385b8ba284afa480b1185cb0",
       "updatedAt": "2026-12-12T13:52:13+09:00"
+    },
+    {
+      "date": "2026-12-14",
+      "reportType": "daily",
+      "filename": "freight_20261214.html",
+      "githubPath": "freight_20261214.html",
+      "title": "아로마 케미칼 운임 · 벙커 데일리 2026-12-14",
+      "weekStart": "",
+      "sha256": "0dfc6dacafe8dab78290a415a7f903990aaf6949eb1b9453f2d6342dc3afead5",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "date": "2026-12-15",
+      "reportType": "daily",
+      "filename": "freight_20261215.html",
+      "githubPath": "freight_20261215.html",
+      "title": "아로마 케미칼 운임 · 벙커 데일리 2026-12-15",
+      "weekStart": "",
+      "sha256": "ec6c0960764370615905aa5a2c1b78937b660ea451a2956916fc54c98d8a214c",
+      "updatedAt": "2026-12-17"
     }
   ]
 }
