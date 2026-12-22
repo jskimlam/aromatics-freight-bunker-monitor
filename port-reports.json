@@ -99,6 +99,36 @@
       "weekStart": "",
       "sha256": "15972d3bacca24ffa59f21f8c59b98b67f8282f85d2f9b78e4c682d4fc67a81d",
       "updatedAt": "2026-12-21"
+    },
+    {
+      "date": "2026-12-18",
+      "reportType": "daily",
+      "filename": "freight_20261218.html",
+      "githubPath": "freight_20261218.html",
+      "title": "아로마 케미칼 운임 · 벙커 데일리 2026-12-18",
+      "weekStart": "",
+      "sha256": "918be6ee9449a0c7877fa3039960dcdbd5c1a3600b9b131c33a2f0fe49fa23d3",
+      "updatedAt": "2026-12-23"
+    },
+    {
+      "date": "2026-12-21",
+      "reportType": "daily",
+      "filename": "freight_20261221.html",
+      "githubPath": "freight_20261221.html",
+      "title": "아로마 케미칼 운임 · 벙커 데일리 2026-12-21",
+      "weekStart": "",
+      "sha256": "9a5c68608b4b7d854156cd8a4203120f5990843fd286f4deade054001c0a44db",
+      "updatedAt": "2026-12-23"
+    },
+    {
+      "date": "2026-12-22",
+      "reportType": "daily",
+      "filename": "freight_20261222.html",
+      "githubPath": "freight_20261222.html",
+      "title": "아로마 케미칼 운임 · 벙커 데일리 2026-12-22",
+      "weekStart": "",
+      "sha256": "831f241510517bd3b68c484475f579670ae1e537c307772eb6a061fb7724dea6",
+      "updatedAt": "2026-12-23"
     }
   ]
 }
